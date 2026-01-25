@@ -9,6 +9,7 @@ export default function Home() {
         doloribus quis.
       </p>
       <p>test</p>
+      <p>test2</p>
     </>
   );
 }

@@ -1,15 +1,10 @@
-export default function Home() {
+export default async function Home() {
+  const date = new Date().toLocaleString();
+
   return (
     <>
       <h1>Hello 001</h1>
-      <p>
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum
-        blanditiis fugiat cum? Molestias quia eius eum, ut dicta, enim, tempora
-        ad voluptatum et voluptatem harum reprehenderit dolorum obcaecati
-        doloribus quis.
-      </p>
-      <p>test</p>
-      <p>test2</p>
+      <p>Current server time: {date}</p>
     </>
   );
 }

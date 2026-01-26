@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   other: {
     language: "en",
     "geo.region": "US",
-    "google-site-verification": "XYZ123abc456", // заменяем на свой код GSC
+    "google-site-verification": "E6rmXQO73dGZABMjWbLwOcoyvzB3LJXEu_ZX_qlKLNk", // заменяем на свой код GSC
   },
   openGraph: {
     title: "Site001",
